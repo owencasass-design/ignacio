@@ -1,0 +1,71 @@
+
+
+.ubicacion-page {
+  background: #000;
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  overflow-x: hidden;
+}
+
+.ubicacion-page .ubicacion-section {
+  margin-top: 120px;
+  text-align: center;
+  padding: 50px 20px;
+  background: radial-gradient(circle at top, rgba(255,60,0,0.08), transparent 70%);
+  min-height: calc(100vh - 120px);
+}
+
+
+.ubicacion-page .ubicacion-section h2 {
+  font-size: 3rem;
+  color: #ff3c00;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 40px;
+  text-shadow: 0 0 20px rgba(255, 60, 0, 0.6);
+}
+
+
+.ubicacion-page .mapa-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 0 80px;
+}
+
+.ubicacion-page .mapa-container iframe {
+  width: 80%;
+  max-width: 900px;
+  height: 450px;
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255, 60, 0, 0.35);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+@media (hover: hover) {
+  .ubicacion-page .mapa-container iframe:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 40px rgba(255, 60, 0, 0.55);
+  }
+}
+
+
+.ubicacion-page .menu.active ~ .ubicacion-section,
+.ubicacion-page .menu.active ~ footer {
+  
+  filter: blur(0.6px) saturate(0.9);
+}
+
+
+@media (max-width: 768px) {
+  .ubicacion-page .ubicacion-section h2 {
+    font-size: 2.2rem;
+  }
+
+  .ubicacion-page .mapa-container iframe {
+    width: 95%;
+    height: 400px;
+  }
+}

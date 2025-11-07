@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mercancía | THE IGNACIO</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/mercancia.css">
+</head>
+<body>
+
+  
+  <video autoplay muted loop id="bg-video">
+    <source src="video/Grabación3.mp4" type="video/mp4">
+  </video>
+
+  
+  <header>
+    <h1 class="logo">THE IGNACIO</h1>
+    <div class="menu-icon" id="menu-icon">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+
+    <nav class="menu" id="menu">
+      <button id="close-menu">&times;</button>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="ubicacion.html">Ubicación</a></li>
+        <li><a href="contenido.html">Contenido</a></li>
+        <li><a href="mercancia.html">Mercancía</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+  <section class="mercancia-section">
+    <h2>todo lo que necesitas para mutar</h2>
+    <p class="intro">Lleva tu entrenamiento al siguiente nivel.</p>
+
+    
+    <button class="toggle-btn" onclick="toggleMenu('suplementos')">Suplementos</button>
+    <div class="menu-content" id="suplementos">
+      <div class="producto"><img src="img/proteina.jpg" alt="Proteína Whey"><p>Proteína Whey — $850 MXN</p></div>
+      <div class="producto"><img src="img/creatina.jpg" alt="Creatina Monohidratada"><p>Creatina Monohidratada — $450 MXN</p></div>
+      <div class="producto"><img src="img/pre.webp" alt="Pre-entreno Psychotic"><p>Pre-entreno Psychotic — $700 MXN</p></div>
+      <div class="producto"><img src="img/aminoacidos.jpg" alt="Aminoácidos BCAA"><p>Aminoácidos BCAA — $400 MXN</p></div>
+      <div class="producto"><img src="img/multi.jpg" alt="Multivitamínico"><p>Multivitamínico — $350 MXN</p></div>
+    </div>
+
+    
+    <button class="toggle-btn" onclick="toggleMenu('accesorios')">Accesorios</button>
+    <div class="menu-content" id="accesorios">
+      <div class="producto"><img src="img/muñequera.jpg" alt="Muñequeras"><p>Muñequeras — $200 MXN</p></div>
+      <div class="producto"><img src="img/straps.jpg" alt="Straps"><p>Straps — $250 MXN</p></div>
+      <div class="producto"><img src="img/cinturon.jpg" alt="Cinturón"><p>Cinturón — $500 MXN</p></div>
+      <div class="producto"><img src="img/shaker.jpg" alt="Shaker"><p>Shaker — $150 MXN</p></div>
+      <div class="producto"><img src="img/cuerda.jpg" alt="Cuerda para saltar"><p>Cuerda para saltar — $180 MXN</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Gym Power | Todos los derechos reservados</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+
+  
+  
+</body>
+</html>
